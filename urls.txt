@@ -1,0 +1,24 @@
+# Valid urls
+https://google.com
+https://www.youtube.com
+https://github.com
+https://stackoverflow.com
+https://golang.org
+https://httpbin.org
+https://cloudflare.com
+https://openai.com
+https://netflix.com
+https://amazon.com
+https://apple.com
+https://microsoft.com
+
+
+# Invalid urls
+https://popabobra.cun
+https://example.invalid
+https://nonexistent123456789.xyzabc
+https://thisdomaindoesnotexist.qwe
+https://badurl..com
+https://google.comm
+https://unknown-domain.abc
+https://microsoft.con

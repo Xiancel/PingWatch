@@ -1,0 +1,23 @@
+2025/12/06 20:52:14 URL: https://popabobra.cun, Time: 20.6405ms, ConectResult: false, Status: 0, Err: Get "https://popabobra.cun": dial tcp: lookup popabobra.cun: no such host
+2025/12/06 20:52:14 URL: https://www.youtube.com, Time: 228.8562ms, ConectResult: true, Status: 200, Err: <nil>
+2025/12/06 20:52:14 URL: https://google.com, Time: 797.6111ms, ConectResult: true, Status: 200, Err: <nil>
+2025/12/10 01:33:33 URL: https://badurl..com, Time: 8.0288ms, ConectResult: false, Status: 0, Err: Get "https://badurl..com": dial tcp: lookup badurl..com: no such host
+2025/12/10 01:33:33 URL: https://microsoft.con, Time: 21.053ms, ConectResult: false, Status: 0, Err: Get "https://microsoft.con": dial tcp: lookup microsoft.con: no such host
+2025/12/10 01:33:33 URL: https://example.invalid, Time: 21.568ms, ConectResult: false, Status: 0, Err: Get "https://example.invalid": dial tcp: lookup example.invalid: no such host
+2025/12/10 01:33:33 URL: https://nonexistent123456789.xyzabc, Time: 31.5728ms, ConectResult: false, Status: 0, Err: Get "https://nonexistent123456789.xyzabc": dial tcp: lookup nonexistent123456789.xyzabc: no such host
+2025/12/10 01:33:33 URL: https://unknown-domain.abc, Time: 38.6528ms, ConectResult: false, Status: 0, Err: Get "https://unknown-domain.abc": dial tcp: lookup unknown-domain.abc: no such host
+2025/12/10 01:33:33 URL: https://popabobra.cun, Time: 56.0455ms, ConectResult: false, Status: 0, Err: Get "https://popabobra.cun": dial tcp: lookup popabobra.cun: no such host
+2025/12/10 01:33:33 URL: https://google.comm, Time: 57.4887ms, ConectResult: false, Status: 0, Err: Get "https://google.comm": dial tcp: lookup google.comm: no such host
+2025/12/10 01:33:33 URL: https://thisdomaindoesnotexist.qwe, Time: 57.4887ms, ConectResult: false, Status: 0, Err: Get "https://thisdomaindoesnotexist.qwe": dial tcp: lookup thisdomaindoesnotexist.qwe: no such host
+2025/12/10 01:33:33 URL: https://openai.com, Time: 105.2795ms, ConectResult: true, Status: 403, Err: <nil>
+2025/12/10 01:33:33 URL: https://stackoverflow.com, Time: 119.615ms, ConectResult: true, Status: 403, Err: <nil>
+2025/12/10 01:33:33 URL: https://github.com, Time: 145.1159ms, ConectResult: true, Status: 200, Err: <nil>
+2025/12/10 01:33:33 URL: https://www.youtube.com, Time: 174.3541ms, ConectResult: true, Status: 200, Err: <nil>
+2025/12/10 01:33:33 URL: https://netflix.com, Time: 213.2387ms, ConectResult: false, Status: 0, Err: Get "https://netflix.com": read tcp 192.168.0.109:51953->3.251.50.149:443: wsarecv: An existing connection was forcibly closed by the remote host.
+2025/12/10 01:33:33 URL: https://apple.com, Time: 250.536ms, ConectResult: true, Status: 200, Err: <nil>
+2025/12/10 01:33:33 URL: https://google.com, Time: 300.8416ms, ConectResult: true, Status: 200, Err: <nil>
+2025/12/10 01:33:34 URL: https://microsoft.com, Time: 401.6274ms, ConectResult: true, Status: 200, Err: <nil>
+2025/12/10 01:33:34 URL: https://golang.org, Time: 528.5237ms, ConectResult: true, Status: 200, Err: <nil>
+2025/12/10 01:33:34 URL: https://httpbin.org, Time: 551.527ms, ConectResult: true, Status: 503, Err: <nil>
+2025/12/10 01:33:34 URL: https://cloudflare.com, Time: 634.0107ms, ConectResult: true, Status: 200, Err: <nil>
+2025/12/10 01:33:34 URL: https://amazon.com, Time: 635.486ms, ConectResult: true, Status: 200, Err: <nil>
